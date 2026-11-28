@@ -227,7 +227,7 @@ export const BRAND_STORY_TABS = {
     highlights: [
       { label: 'IRB Tatuzinho', value: 'Fundada em 1950' },
       { label: 'Presença Global', value: '+40 países' },
-      { label: 'Portfólio Completo', value: '7 linhas de bebidas' },
+      { label: 'Portfólio Completo', value: '6 linhas de bebidas' },
     ],
   },
   redesenho: {
