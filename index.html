@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velho Barreiro &amp; VB Vibe — Tradição Brasileira em Nova Vibe</title>
+  <meta name="description" content="Projeto de redesenho da marca Velho Barreiro apresentando a linha tradicional de garrafas e a nova linha jovem VB Vibe em latas de 269 ml." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header Flutuante -->
+  <header class="site-header">
+    <div class="header-pill">
+      <a href="#topo" class="brand-mark" aria-label="Velho Barreiro e VB Vibe - Início">
+        <span class="brand-mark__emblem" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 14A7 7 0 0 1 19 14H5Z" fill="currentColor" />
+            <path d="M3 17.5C5.2 19.5 7.4 15.5 9.6 17.5C11.8 19.5 14.2 15.5 16.4 17.5C18.2 19.1 19.8 17.2 21 17.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-mark__text">
+          <span class="brand-mark__title">VELHO BARREIRO</span>
+          <span class="brand-mark__sub">&amp; VB VIBE</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#vb-vibe">VB Vibe</a>
+        <a href="#experiencia-3d">Experiência 3D</a>
+        <a href="#linha-classica">Linha Clássica</a>
+        <a href="#sobre">Sobre a Marca</a>
+        <a href="#onde-comprar">Onde Comprar</a>
+      </nav>
+
+      <a href="#onde-comprar" class="header-cta">Encontrar VB Vibe</a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu mobile" hidden>
+      <a href="#vb-vibe">VB Vibe (Nova Linha)</a>
+      <a href="#experiencia-3d">Experiência 3D Interativa</a>
+      <a href="#linha-classica">Linha Clássica (Garrafas)</a>
+      <a href="#sobre">Sobre &amp; Redesenho</a>
+      <a href="#onde-comprar">Onde Comprar</a>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow-pill">
+            <span class="eyebrow-pill__dot" aria-hidden="true"></span>
+            Redesenho de Marca • Brasilidade em Duas Gerações
+          </span>
+          <h1 class="hero-title">
+            A cachaça mais brasileira agora tem uma <em>nova Vibe</em>.
+          </h1>
+          <p class="hero-lead">
+            Das clássicas garrafas que atravessam gerações às novas latas <strong>VB Vibe 269 ml</strong> prontas para beber: tradição de raiz encontra o frescor solar da nova geração.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#experiencia-3d" class="btn btn-primary">Explorar Lata em 3D</a>
+            <a href="#linha-classica" class="btn btn-secondary">Ver Linha Clássica</a>
+          </div>
+
+          <div class="hero-flavor-bar" role="group" aria-label="Escolha o sabor em destaque">
+            <span class="hero-flavor-label">Sabor em destaque:</span>
+            <button type="button" class="flavor-chip" data-hero-flavor="abacaxi" aria-pressed="true" style="--chip-color: #FF4D1A">
+              <span class="flavor-chip__swatch"></span> Abacaxi &amp; Hortelã
+            </button>
+            <button type="button" class="flavor-chip" data-hero-flavor="limao" aria-pressed="false" style="--chip-color: #68D300">
+              <span class="flavor-chip__swatch"></span> Limão
+            </button>
+            <button type="button" class="flavor-chip" data-hero-flavor="maracuja" aria-pressed="false" style="--chip-color: #F5B700">
+              <span class="flavor-chip__swatch"></span> Maracujá
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Vitrine interativa das latas VB Vibe">
+          <div class="hero-sun-ring" aria-hidden="true"></div>
+          <div class="hero-aura" aria-hidden="true"></div>
+
+          <div class="hero-cans-fan" id="hero-cans-fan">
+            <button type="button" class="hero-can-item is-center" data-can-id="abacaxi" aria-label="Selecionar VB Vibe Abacaxi e Hortelã">
+              <img src="assets/img/vb-vibe-abacaxi.png" alt="Lata VB Vibe Abacaxi e Hortelã 269 ml" />
+            </button>
+            <button type="button" class="hero-can-item is-left" data-can-id="limao" aria-label="Selecionar VB Vibe Limão">
+              <img src="assets/img/vb-vibe-limao.png" alt="Lata VB Vibe Limão Caipirinha Clássica 269 ml" />
+            </button>
+            <button type="button" class="hero-can-item is-right" data-can-id="maracuja" aria-label="Selecionar VB Vibe Maracujá">
+              <img src="assets/img/vb-vibe-maracuja.png" alt="Lata VB Vibe Maracujá com Cachaça 269 ml" />
+            </button>
+          </div>
+
+          <div class="hero-floating-card" id="hero-floating-card">
+            <span class="hero-floating-card__eyebrow">Lançamento • 269 ml</span>
+            <h2 class="hero-floating-card__title">VB Vibe Abacaxi &amp; Hortelã</h2>
+            <p class="hero-floating-card__meta">Abacaxi, hortelã e cachaça • 7,9% vol.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE CINÉTICO -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">VB VIBE 269 ML <span class="marquee-sep">☀</span></span>
+        <span class="marquee-item">ABACAXI &amp; HORTELÃ <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">LIMÃO CAIPIRINHA CLÁSSICA <span class="marquee-sep">☀</span></span>
+        <span class="marquee-item">MARACUJÁ COM CACHAÇA <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">VELHO BARREIRO DESDE 1873 <span class="marquee-sep">☀</span></span>
+        <span class="marquee-item">TRADICIONAL • LIMÃO • GOLD <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">VB VIBE 269 ML <span class="marquee-sep">☀</span></span>
+        <span class="marquee-item">ABACAXI &amp; HORTELÃ <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">LIMÃO CAIPIRINHA CLÁSSICA <span class="marquee-sep">☀</span></span>
+        <span class="marquee-item">MARACUJÁ COM CACHAÇA <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">VELHO BARREIRO DESDE 1873 <span class="marquee-sep">☀</span></span>
+        <span class="marquee-item">TRADICIONAL • LIMÃO • GOLD <span class="marquee-sep">✦</span></span>
+      </div>
+    </div>
+
+    <!-- NOVA LINHA JOVEM: VB VIBE -->
+    <section id="vb-vibe" class="vibe-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow-pill">Nova Submarca Jovem • Pronta para Beber</span>
+            <h2 class="section-title">Linha <em>VB Vibe</em> em lata</h2>
+          </div>
+          <p class="section-desc">
+            Pensada para praia, festival, churrasco e esquenta: três sabores tropicais em lata slim de 269 ml que levam o DNA da Velho Barreiro para o público jovem.
+          </p>
+        </div>
+
+        <div class="product-grid" id="vibe-grid"></div>
+      </div>
+    </section>
+
+    <!-- ANIMAÇÃO 3D NO MEIO DO SITE (PALCO STICKY THREE.JS) -->
+    <section id="experiencia-3d" class="stage-3d-section" aria-label="Animação 3D interativa da lata VB Vibe">
+      <div class="stage-3d__sticky">
+        <div class="container stage-3d__grid">
+          <div>
+            <span class="stage-3d__eyebrow">Motion Design &amp; WebGL 3D Interativo</span>
+            <h2 class="section-title" style="color: var(--ink-light); margin-top: 0.45rem;">
+              Explore a lata em <em>360 graus</em>
+            </h2>
+
+            <div class="stage-3d__progress-rail" aria-hidden="true">
+              <div class="stage-3d__progress-fill" id="stage-progress-fill"></div>
+            </div>
+
+            <div class="stage-3d__chapters" id="stage-chapters"></div>
+
+            <div class="stage-3d__controls">
+              <button type="button" class="stage-flavor-btn" data-stage-flavor="abacaxi" aria-pressed="true">Abacaxi &amp; Hortelã</button>
+              <button type="button" class="stage-flavor-btn" data-stage-flavor="limao" aria-pressed="false">Limão</button>
+              <button type="button" class="stage-flavor-btn" data-stage-flavor="maracuja" aria-pressed="false">Maracujá</button>
+              <button type="button" class="stage-spin-btn" id="stage-spin-btn">↻ Girar 360°</button>
+            </div>
+          </div>
+
+          <div class="stage-3d__viewport">
+            <div class="stage-3d__hud-top">
+              <span class="stage-hud-pill" id="stage-flavor-hud">VB Vibe • Abacaxi &amp; Hortelã</span>
+              <span class="stage-hud-pill">Arraste para girar 360°</span>
+            </div>
+
+            <canvas id="can-stage-canvas" aria-label="Modelo 3D interativo da lata VB Vibe"></canvas>
+
+            <div class="stage-3d-fallback" id="stage-3d-fallback" hidden>
+              <img class="stage-3d-fallback__can" src="assets/img/vb-vibe-abacaxi.png" alt="Lata VB Vibe em visualização alternativa" />
+            </div>
+
+            <div class="stage-3d__hud-bottom">
+              <span class="stage-hud-pill" id="stage-stat-hud">Slim Can 269 ml • Alumínio Gelado</span>
+              <button type="button" class="btn btn-primary" id="stage-details-btn" style="padding: 0.55rem 1.05rem; font-size: 0.84rem;">
+                Ver ficha do sabor
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINHA CLÁSSICA: GARRAFAS TRADICIONAIS -->
+    <section id="linha-classica" class="classic-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow-pill">O Legado Original • Garrafas Icônicas</span>
+            <h2 class="section-title">Linha <em>Velho Barreiro</em> Clássica</h2>
+          </div>
+          <p class="section-desc">
+            A base sólida que construiu a marca em todo o Brasil: garrafas emblemáticas para preparar caipirinhas, compartilhar em mesa de boteco ou degustar pura.
+          </p>
+        </div>
+
+        <div class="product-grid" id="classic-grid"></div>
+
+        <!-- Comparativo de Arquitetura de Marca -->
+        <div class="duel-band reveal">
+          <span class="eyebrow-pill">Arquitetura de Portfólio</span>
+          <h3 class="section-title" style="font-size: clamp(1.5rem, 2.8vw, 2.2rem); margin-top: 0.65rem;">
+            Qual é o seu <em>momento</em>?
+          </h3>
+          <div class="duel-grid">
+            <div class="duel-col duel-col--classic">
+              <span class="eyebrow-pill">Tradição &amp; Ritual</span>
+              <h4>Velho Barreiro Clássica</h4>
+              <ul class="duel-list">
+                <li>Garrafas de <strong>700 ml e 910 ml</strong> com alta versatilidade.</li>
+                <li>Feita para <strong>preparar caipirinhas, batidas e drinks autorais</strong>.</li>
+                <li>Visual patrimonial com o icônico barril e cana-de-açúcar.</li>
+                <li>Ideal para churrascos de família, bares e celebrações à mesa.</li>
+              </ul>
+            </div>
+            <div class="duel-col duel-col--vibe">
+              <span class="eyebrow-pill" style="background: rgba(255,255,255,0.1); color: #FAF6EE; border-color: rgba(255,255,255,0.15);">Energia Jovem</span>
+              <h4>VB Vibe (Ready to Drink)</h4>
+              <ul class="duel-list">
+                <li>Latas slim de <strong>269 ml</strong> prontas para gelar e abrir na hora.</li>
+                <li>Teor equilibrado (<strong>7,9% vol.</strong>) em três sabores tropicais.</li>
+                <li>Estética solar brasileira: símbolo do <strong>sol sobre a onda</strong>.</li>
+                <li>Ideal para praia, festivais, pré-festa e encontros espontâneos.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE A MARCA & REDESENHO -->
+    <section id="sobre" class="story-section">
+      <div class="container story-layout">
+        <div class="reveal">
+          <span class="eyebrow-pill">Sobre o Projeto &amp; História</span>
+          <h2 class="section-title" style="margin-bottom: 1.5rem;">
+            Tradição que evolui com a cultura <em>brasileira</em>
+          </h2>
+          <div class="story-tabs" role="tablist" aria-label="Capítulos da história da marca">
+            <button type="button" class="story-tab-btn" role="tab" aria-selected="true" data-story-tab="raizes">
+              <span class="story-tab-btn__num">01 • Origem</span>
+              <span class="story-tab-btn__title">Raízes &amp; Tradição</span>
+            </button>
+            <button type="button" class="story-tab-btn" role="tab" aria-selected="false" data-story-tab="redesenho">
+              <span class="story-tab-btn__num">02 • Estratégia</span>
+              <span class="story-tab-btn__title">Por que criar a VB Vibe?</span>
+            </button>
+            <button type="button" class="story-tab-btn" role="tab" aria-selected="false" data-story-tab="vibe">
+              <span class="story-tab-btn__num">03 • Identidade Visual</span>
+              <span class="story-tab-btn__title">O Sistema Solar &amp; Onda</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="story-panel reveal" id="story-panel" role="tabpanel">
+          <!-- preenchido via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ONDE COMPRAR -->
+    <section id="onde-comprar" class="buy-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow-pill">Disponibilidade Nacional</span>
+            <h2 class="section-title">Onde <em>comprar</em></h2>
+          </div>
+          <p class="section-desc">
+            Busque pela sua cidade ou filtre por canal para encontrar tanto as garrafas clássicas quanto as novas latas VB Vibe geladas.
+          </p>
+        </div>
+
+        <div class="buy-controls">
+          <div class="buy-search-row">
+            <label for="city-search" class="sr-only">Buscar por cidade ou rede</label>
+            <input type="search" id="city-search" class="buy-input" placeholder="Digite sua cidade (ex: São Paulo, Rio de Janeiro, Rio Claro)..." />
+          </div>
+
+          <div class="city-chips" id="quick-cities" aria-label="Atalhos de cidades"></div>
+          <div class="channel-filters" id="channel-filters" role="group" aria-label="Filtrar por tipo de ponto de venda"></div>
+        </div>
+
+        <div class="retailers-grid" id="retailers-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">Velho Barreiro &amp; VB Vibe</h3>
+          <p style="color: var(--ink-light-muted); max-width: 40ch; margin: 0;">
+            Projeto acadêmico de redesenho de marca unindo o patrimônio da cachaça brasileira à energia solar da linha pronta para beber VB Vibe.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-title">Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="#vb-vibe">VB Vibe (Latas 269 ml)</a></li>
+            <li><a href="#experiencia-3d">Experiência 3D</a></li>
+            <li><a href="#linha-classica">Linha Clássica (Garrafas)</a></li>
+            <li><a href="#sobre">Sobre o Redesenho</a></li>
+            <li><a href="#onde-comprar">Onde Comprar</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Portfólio Completo</h4>
+          <ul class="footer-links">
+            <li>VB Vibe Abacaxi &amp; Hortelã</li>
+            <li>VB Vibe Limão Caipirinha</li>
+            <li>VB Vibe Maracujá</li>
+            <li>Velho Barreiro Tradicional &amp; Limão</li>
+            <li>Velho Barreiro Gold</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <span class="age-badge-18">+18 • APRECIE COM MODERAÇÃO</span>
+        <span>Venda proibida para menores de 18 anos. Se beber, não dirija. Projeto conceito acadêmico.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE VERIFICAÇÃO DE IDADE +18 -->
+  <dialog id="age-gate-dialog" class="vb-dialog vb-dialog--dark" aria-labelledby="age-gate-title">
+    <div class="dialog-inner age-gate-box">
+      <span class="age-badge-18">+18 • Consumo Responsável</span>
+      <h2 id="age-gate-title">Você tem 18 anos ou mais?</h2>
+      <p style="color: var(--ink-light-muted); margin: 0;">
+        Este site apresenta bebidas alcoólicas das linhas <strong>Velho Barreiro</strong> e <strong>VB Vibe</strong>. Confirme sua maioridade para continuar.
+      </p>
+      <div class="age-gate-actions">
+        <button type="button" class="btn btn-primary" id="age-confirm-btn">Sim, tenho 18+ anos</button>
+        <button type="button" class="btn btn-secondary" id="age-deny-btn" style="color: var(--ink-light); border-color: rgba(255,255,255,0.28);">
+          Não tenho 18 anos
+        </button>
+      </div>
+      <p id="age-deny-msg" style="color: var(--maracuja); font-weight: 700; margin-top: 1rem;" hidden>
+        O consumo de bebidas alcoólicas é permitido apenas para maiores de 18 anos.
+      </p>
+    </div>
+  </dialog>
+
+  <!-- MODAL DE DETALHES DO PRODUTO -->
+  <dialog id="product-dialog" class="vb-dialog" aria-labelledby="modal-product-title">
+    <button type="button" class="dialog-close-btn" id="product-dialog-close" aria-label="Fechar detalhes">✕</button>
+    <div class="dialog-inner" id="product-dialog-content"></div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
