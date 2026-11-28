@@ -40,13 +40,47 @@
 
       <nav class="site-nav" aria-label="Navegação principal">
         <a href="#vb-vibe">VB Vibe</a>
+        <div class="nav-dropdown" id="home-lines-dropdown">
+          <button type="button" class="nav-dropdown__trigger" aria-expanded="false">
+            Nossas Linhas <span aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown__menu" role="menu">
+            <a href="#vb-vibe" class="nav-dropdown__item">
+              <span class="nav-dropdown__dot" style="background: #FF4D1A"></span>
+              <span><strong>VB Vibe</strong><small>Nova Linha Jovem • 269 ml</small></span>
+            </a>
+            <a href="linha-tradicional.html" class="nav-dropdown__item">
+              <span class="nav-dropdown__dot" style="background: #C62828"></span>
+              <span><strong>Linha Tradicional</strong><small>Clássicas, Café, Alambique &amp; Reservas</small></span>
+            </a>
+            <a href="vb-refresca.html" class="nav-dropdown__item">
+              <span class="nav-dropdown__dot" style="background: #68D300"></span>
+              <span><strong>VB Refresca</strong><small>Prontos para Beber • 350 ml</small></span>
+            </a>
+            <a href="beachs-sun.html" class="nav-dropdown__item">
+              <span class="nav-dropdown__dot" style="background: #F5B700"></span>
+              <span><strong>Beach's &amp; Sun</strong><small>Drinks de Verão • 5 sabores</small></span>
+            </a>
+            <a href="linha-diamond.html" class="nav-dropdown__item">
+              <span class="nav-dropdown__dot" style="background: #18A999"></span>
+              <span><strong>Linha Diamond</strong><small>Top Premium &amp; Coleção Joia</small></span>
+            </a>
+            <a href="murdocks-gin.html" class="nav-dropdown__item">
+              <span class="nav-dropdown__dot" style="background: #3E8E7E"></span>
+              <span><strong>Murdock's Dry Gin</strong><small>Dry Gin &amp; Edições Prata</small></span>
+            </a>
+            <a href="linha-premium.html" class="nav-dropdown__item">
+              <span class="nav-dropdown__dot" style="background: #C9962B"></span>
+              <span><strong>Linha Premium</strong><small>Platinum Amburana &amp; Super Luxo</small></span>
+            </a>
+          </div>
+        </div>
         <a href="#experiencia-3d">Experiência 3D</a>
-        <a href="#linha-classica">Linha Clássica</a>
         <a href="#sobre">Sobre a Marca</a>
         <a href="#onde-comprar">Onde Comprar</a>
       </nav>
 
-      <a href="#onde-comprar" class="header-cta">Encontrar VB Vibe</a>
+      <a href="#todas-linhas" class="header-cta">Todas as Linhas</a>
 
       <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menu">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
@@ -60,7 +94,12 @@
     <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu mobile" hidden>
       <a href="#vb-vibe">VB Vibe (Nova Linha)</a>
       <a href="#experiencia-3d">Experiência 3D Interativa</a>
-      <a href="#linha-classica">Linha Clássica (Garrafas)</a>
+      <a href="linha-tradicional.html">Linha Tradicional (8 produtos)</a>
+      <a href="vb-refresca.html">VB Refresca (7 produtos)</a>
+      <a href="beachs-sun.html">Beach's &amp; Sun (5 produtos)</a>
+      <a href="linha-diamond.html">Linha Diamond (15 itens)</a>
+      <a href="murdocks-gin.html">Murdock's Dry Gin (4 edições)</a>
+      <a href="linha-premium.html">Linha Premium Platinum (2 edições)</a>
       <a href="#sobre">Sobre &amp; Redesenho</a>
       <a href="#onde-comprar">Onde Comprar</a>
     </nav>
@@ -255,6 +294,23 @@
       </div>
     </section>
 
+    <!-- UNIVERSO VELHO BARREIRO: TODAS AS LINHAS OFICIAIS -->
+    <section id="todas-linhas" class="universe-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow-pill">Portfólio Completo • 6 Linhas Oficiais + VB Vibe</span>
+            <h2 class="section-title">Universo <em>Velho Barreiro</em></h2>
+          </div>
+          <p class="section-desc">
+            Navegue por todas as linhas oficiais da marca — das tradicionais e prontas para beber ao gin botânico e às edições de colecionador Diamond e Platinum.
+          </p>
+        </div>
+
+        <div class="universe-grid" id="home-universe-grid"></div>
+      </div>
+    </section>
+
     <!-- SOBRE A MARCA & REDESENHO -->
     <section id="sobre" class="story-section">
       <div class="container story-layout">
@@ -324,23 +380,24 @@
           </p>
         </div>
         <div>
-          <h4 class="footer-title">Navegação</h4>
+          <h4 class="footer-title">Todas as Linhas</h4>
           <ul class="footer-links">
             <li><a href="#vb-vibe">VB Vibe (Latas 269 ml)</a></li>
-            <li><a href="#experiencia-3d">Experiência 3D</a></li>
-            <li><a href="#linha-classica">Linha Clássica (Garrafas)</a></li>
-            <li><a href="#sobre">Sobre o Redesenho</a></li>
-            <li><a href="#onde-comprar">Onde Comprar</a></li>
+            <li><a href="linha-tradicional.html">Linha Tradicional</a></li>
+            <li><a href="vb-refresca.html">VB Refresca</a></li>
+            <li><a href="beachs-sun.html">Beach's &amp; Sun</a></li>
+            <li><a href="linha-diamond.html">Linha Diamond</a></li>
+            <li><a href="murdocks-gin.html">Murdock's Dry Gin</a></li>
+            <li><a href="linha-premium.html">Linha Premium Platinum</a></li>
           </ul>
         </div>
         <div>
-          <h4 class="footer-title">Portfólio Completo</h4>
+          <h4 class="footer-title">Navegação</h4>
           <ul class="footer-links">
-            <li>VB Vibe Abacaxi &amp; Hortelã</li>
-            <li>VB Vibe Limão Caipirinha</li>
-            <li>VB Vibe Maracujá</li>
-            <li>Velho Barreiro Tradicional &amp; Limão</li>
-            <li>Velho Barreiro Gold</li>
+            <li><a href="#experiencia-3d">Experiência 3D</a></li>
+            <li><a href="#linha-classica">Destaques Clássicos</a></li>
+            <li><a href="#sobre">Sobre o Redesenho</a></li>
+            <li><a href="#onde-comprar">Onde Comprar</a></li>
           </ul>
         </div>
       </div>

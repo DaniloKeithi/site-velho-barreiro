@@ -7,6 +7,7 @@ import {
   RETAILERS,
   QUICK_CITIES,
 } from './data.js';
+import { BRAND_LINES } from './catalog-data.js';
 import { initCanStage } from './scene3d.js';
 
 const productMap = new Map(ALL_PRODUCTS.map((p) => [p.id, p]));
@@ -560,12 +561,51 @@ function initScrollReveal() {
 }
 
 /* ======================================================
+   11. Home Brand Universe & Dropdown
+   ====================================================== */
+function initHomeUniverse() {
+  const grid = document.getElementById('home-universe-grid');
+  if (grid) {
+    const officialLines = BRAND_LINES.filter((l) => l.id !== 'vb-vibe');
+    grid.innerHTML = officialLines
+      .map(
+        (l) => `
+      <a href="${l.href}" class="universe-card reveal" style="--card-accent: ${l.accent};">
+        <div class="universe-card__media ${l.isCutout ? 'is-cutout' : ''}">
+          <img src="${l.image}" alt="${l.name}" loading="lazy" />
+        </div>
+        <div class="universe-card__body">
+          <span class="product-badge">${l.tag}</span>
+          <h3>${l.name}</h3>
+          <p>${l.summary}</p>
+          <span class="universe-card__link">Abrir página da linha (${l.count}) →</span>
+        </div>
+      </a>`
+      )
+      .join('');
+  }
+
+  const ddWrap = document.getElementById('home-lines-dropdown');
+  const ddTrigger = ddWrap?.querySelector('.nav-dropdown__trigger');
+  ddTrigger?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = ddWrap.classList.toggle('is-open');
+    ddTrigger.setAttribute('aria-expanded', String(isOpen));
+  });
+  document.addEventListener('click', () => {
+    ddWrap?.classList.remove('is-open');
+    ddTrigger?.setAttribute('aria-expanded', 'false');
+  });
+}
+
+/* ======================================================
    Boot
    ====================================================== */
 document.addEventListener('DOMContentLoaded', () => {
   initAgeGate();
   initMobileNav();
   renderProducts();
+  initHomeUniverse();
   initHeroShowcase();
   initProductModal();
   init3DExperience();

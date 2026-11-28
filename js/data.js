@@ -221,13 +221,13 @@ export const STAGE_3D_CHAPTERS = [
 
 export const BRAND_STORY_TABS = {
   raizes: {
-    eyebrow: 'Patrimônio Cultural Brasileiro',
-    title: 'De Rio Claro para os copos de todo o país',
-    body: 'Nascida no coração do interior paulista, a Velho Barreiro construiu sua fama pela pureza da cana-de-açúcar e pelo processo de bidestilação que tornou sua cachaça referência absoluta em caipirinhas, botecos e mesas brasileiras.',
+    eyebrow: 'IRB Tatuzinho 3 Fazendas • Patrimônio Brasileiro',
+    title: 'Do interior paulista para os copos de todo o mundo',
+    body: 'Operada pela IRB – Indústrias Reunidas de Bebidas Tatuzinho 3 Fazendas Ltda. (fundada em 1950 em Piracicaba-SP e com tradição enraizada em Rio Claro-SP), a Velho Barreiro conquistou o país pela pureza da cana-de-açúcar e pelo processo de destilação que expandiu seu portfólio para linhas clássicas, RTD, gin e edições joia Diamond e Platinum.',
     highlights: [
-      { label: 'Fundação da Tradição', value: 'Desde 1873' },
+      { label: 'IRB Tatuzinho', value: 'Fundada em 1950' },
       { label: 'Presença Global', value: '+40 países' },
-      { label: 'Assinatura Visual', value: 'Tonel & Cana-de-Açúcar' },
+      { label: 'Portfólio Completo', value: '7 linhas de bebidas' },
     ],
   },
   redesenho: {
